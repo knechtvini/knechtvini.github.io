@@ -1,6 +1,35 @@
 ---
 layout: default
 ---
+3311
+
+Era apenas naturalidade 
+e só
+estudante morto em assalto em porto alegre
+é sepultado em estrela algumas peças de roupas
+e uma carteira e uma aliança guardada em uma
+embalagem para [o presente
+o peso sobre a caneta contra a escrita sobre a folhagem
+é um sim ou é um não e por que seria um sim
+então me dê outro sinal (...)
+estudei isso a vida toda e você fez com 
+apenas naturalidade
+você precisa parar com essa mania de visitar túmulos
+por que túmulos me lembra vagalumes
+amor é socorrido por populares
+a informação sobre o sepultamento consta na relação
+de personalidades enterradas no cemitério
+não consegui confirmar publicamente o número do jazigo
+recomendo telefonar antes de se deslocar
+é uma visita possível sim inclusive 
+(para quem deseja prestar)
+uma homenagem à memória de vinicius
+mora em estrela é chamado de estrelense alegre alegrense
+um pôr do sol em preto e branco envolvido no assassinato
+morte de estudante comove a estrela
+clamaram por paz e justiça e tentativa de salto temporal]
+estrelas...
+---
 3310
 
 ODE IO 
