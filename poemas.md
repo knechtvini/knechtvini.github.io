@@ -1,6 +1,10 @@
 ---
 layout: default
 ---
+3312
+
+Aposentado da poesia.
+---
 3311
 
 Era apenas naturalidade 
