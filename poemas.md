@@ -1,6 +1,40 @@
 ---
 layout: default
 ---
+3317
+
+você não ama passa o tempo todo 
+relembrando o quanto amava e de 
+tanto lembrar parece que ainda 
+ama
+---
+3316
+
+querida família cada um tome um 
+comprimido desses com um copo 
+de água
+---
+3315
+
+um livro com vários começos 
+de histórias
+outro com vários meios
+---
+3314
+
+— eu escrevi esse livro em 
+menos de um ano
+— mas você fez só isso né?
+— quê?
+— ficou fazendo só isso né?
+— é, só
+---
+3313
+
+entupir o vaso sanitário da família 
+com o próprio cocô na primeira janta 
+com a família da namorada
+---
 3312
 
 Aposentado da poesia.
