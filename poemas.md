@@ -1,6 +1,32 @@
 ---
 layout: default
 ---
+3319
+
+cartaz de encontrado no poste
+
+sinto que muito do que nasci
+nasci e vivi para este momento
+
+para contar a história do pior hambúrguer 
+do mundo e da minha história
+
+velho sujo nojento vencido falso
+
+queijo estragado pão velho maionese vencida
+bife velho e malcozido
+
+camisinha sabor apocalipse
+
+consegui errar tudo
+e ainda ter azar em tudo
+ao mesmo tempo
+
+gozos aleatórios
+“ele era” um “gênio”
+
+cartaz de encontrado no post
+---
 3318
 
 as coisas devem melhorar
