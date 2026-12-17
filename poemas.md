@@ -1,6 +1,23 @@
 ---
 layout: default
 ---
+3320
+
+ele empacotava shampoos detergentes alimentos
+arroz tudo em papel de presente dava-se ao trabalho 
+de embrulhar cada produto e me entregá-lo como se 
+fosse realmente um presente e era presente
+ele dava um jeito de encardir o próprio all star e se 
+gabava disso só usava aquele havia algum tempo
+dizia afirmava que não o haviam ensinado a correr 
+mas que podia voar pelo menos por um dia
+então ele dizia ou talvez criasse crocodilos que voavam
+hipopótamos que voavam elefantes-africanos que voavam 
+ursos-polares que voavam tigres que voavam dizia 
+ou imaginava todos esses animais como criaturas capazes 
+de voar afirmava que era assim que as coisas aconteciam 
+dentro de sua cabeça naqueles últimos dias 
+---
 3319
 
 cartaz de encontrado no poste
