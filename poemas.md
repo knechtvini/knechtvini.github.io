@@ -1,6 +1,21 @@
 ---
 layout: default
 ---
+3318
+
+as coisas devem melhorar
+con
+
+forme a poesia
+---
+3317
+
+querido irmão,
+amei apertar
+a sua mão.
+
+_ NEGÓCIOS
+---
 3316
 
 querida família cada um tome um 
