@@ -1,13 +1,6 @@
 ---
 layout: default
 ---
-3317
-
-você não ama passa o tempo todo 
-relembrando o quanto amava e de 
-tanto lembrar parece que ainda 
-ama
----
 3316
 
 querida família cada um tome um 
